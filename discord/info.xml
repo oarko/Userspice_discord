@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin>
+  <name>Discord</name>
+  <author>ArrayBytes</author>
+  <website>https://arraybytes.com</website>
+  <version>0.3.0</version>
+  <release>2026-11-29</release>
+  <tested>6.1.7</tested>
+  <description>
+    Event-driven Discord bot. Call usDiscord('event-name', $data) from anywhere in UserSpice and the
+    plugin posts to the Discord channels configured for that event, using ${variable} templates with
+    text, embeds, polls, attachments and server emojis. Includes a delivery log with retry, and a
+    documented UsDiscord class for building events, rules and user-facing panels in your own pages.
+  </description>
+  <button>Discord</button>
+</plugin>

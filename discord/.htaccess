@@ -1,0 +1,5 @@
+# Discord plugin: only assets/, the AJAX handlers in parsers/ (see parsers/.htaccess) and logo.png are
+# meant to be fetched by a browser. Everything else is included by UserSpice on the server.
+<FilesMatch "(?i)\.(php|phtml|md|txt|sql|xml|json|bak|log|dist|orig|swp)$">
+    Require all denied
+</FilesMatch>

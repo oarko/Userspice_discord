@@ -1,0 +1,4 @@
+# Panel AJAX handler. It checks the session-bound panel scope and the CSRF token itself.
+<FilesMatch "\.php$">
+    Require all granted
+</FilesMatch>

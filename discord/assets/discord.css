@@ -1,0 +1,78 @@
+/* Discord plugin panels. Uses Bootstrap 5.3 variables so it follows light/dark themes. */
+.usd-panel { position: relative; }
+.usd-summary { cursor: pointer; }
+.usd-alerts:empty { display: none; }
+.usd-alerts { padding-top: .5rem; }
+.usd-event-list { max-height: 70vh; overflow-y: auto; }
+.usd-ev-name { font-size: .85rem; }
+.list-group-item.active .usd-ev-name, .list-group-item.active .text-muted { color: inherit !important; }
+.usd-section { border-top: 1px solid var(--bs-border-color); padding-top: .75rem; }
+.usd-legend { font-size: .95rem; font-weight: 600; margin-bottom: .5rem; float: none; width: auto; }
+.usd-var { font-family: var(--bs-font-monospace); font-size: .75rem; padding: .1rem .4rem; }
+.usd-pre { max-height: 320px; overflow: auto; background: var(--bs-tertiary-bg); border: 1px solid var(--bs-border-color); border-radius: .375rem; padding: .5rem; white-space: pre-wrap; word-break: break-word; }
+.usd-embed-card { border-left: 4px solid var(--bs-border-color) !important; }
+.usd-emo-in { max-width: 7rem; }
+.usd-err { max-width: 22rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.usd-log td { vertical-align: middle; }
+
+/* emoji picker */
+.usd-emoji-pop { position: absolute; z-index: 1060; width: 320px; max-width: 90vw; }
+.usd-emoji-grid { display: flex; flex-wrap: wrap; gap: 2px; max-height: 220px; overflow-y: auto; }
+.usd-emo { width: 36px; height: 36px; padding: 2px; font-size: 1.25rem; line-height: 1; }
+.usd-emo:hover { background: var(--bs-secondary-bg); }
+.usd-inline-emoji { width: 1.375em; height: 1.375em; vertical-align: -0.3em; object-fit: contain; }
+
+/* Discord-like preview */
+.usd-preview { --usd-bg: #313338; --usd-text: #dbdee1; --usd-muted: #949ba4; --usd-embed: #2b2d31; --usd-link: #00a8fc; }
+[data-bs-theme=light] .usd-preview, .usd-preview.light { --usd-bg: #ffffff; --usd-text: #313338; --usd-muted: #5c5e66; --usd-embed: #f2f3f5; --usd-link: #006ce7; }
+.usd-msg { background: var(--usd-bg, #313338); color: var(--usd-text, #dbdee1); border-radius: .5rem; padding: .75rem 1rem; font-size: .9rem; }
+.usd-msg-head { display: flex; align-items: center; gap: .5rem; margin-bottom: .25rem; }
+.usd-avatar { width: 32px; height: 32px; border-radius: 50%; display: inline-block; }
+.usd-avatar-ph { background: #5865f2; }
+.usd-bot-tag { background: #5865f2; color: #fff; font-size: .625rem; font-weight: 600; border-radius: 3px; padding: 0 4px; }
+.usd-msg-content { white-space: pre-wrap; word-break: break-word; margin-left: 40px; }
+.usd-embed { display: flex; gap: .75rem; margin: .35rem 0 0 40px; max-width: 520px; background: var(--usd-embed, #2b2d31); border-left: 4px solid #1e1f22; border-radius: 4px; padding: .6rem .75rem; }
+.usd-embed-main { flex: 1; min-width: 0; }
+.usd-embed-author { display: flex; align-items: center; gap: .4rem; font-size: .8rem; font-weight: 600; margin-bottom: .25rem; }
+.usd-embed-author img { width: 20px; height: 20px; border-radius: 50%; }
+.usd-embed-title { display: block; font-weight: 600; color: var(--usd-text, #fff); margin-bottom: .25rem; }
+a.usd-embed-title { color: var(--usd-link, #00a8fc); text-decoration: none; }
+.usd-embed-desc { white-space: pre-wrap; word-break: break-word; font-size: .85rem; }
+.usd-embed-fields { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .5rem; font-size: .85rem; }
+.usd-embed-field { flex: 1 1 100%; white-space: pre-wrap; word-break: break-word; }
+.usd-embed-field.inline { flex: 1 1 30%; }
+.usd-embed-image { max-width: 100%; max-height: 300px; border-radius: 4px; margin-top: .5rem; }
+.usd-embed-thumb { width: 80px; height: 80px; object-fit: cover; border-radius: 4px; }
+.usd-embed-footer { font-size: .75rem; color: var(--usd-muted, #949ba4); margin-top: .5rem; }
+.usd-poll { margin: .35rem 0 0 40px; max-width: 440px; background: var(--usd-embed, #2b2d31); border-radius: 8px; padding: .75rem; }
+.usd-poll-answer { border: 1px solid rgba(128, 128, 128, .35); border-radius: 6px; padding: .4rem .6rem; margin-top: .3rem; }
+.usd-attach { margin: .35rem 0 0 40px; font-size: .85rem; color: var(--usd-link, #00a8fc); }
+
+/* docs */
+.usd-docs h3 { font-size: 1.25rem; }
+.usd-docs h4 { font-size: 1.1rem; }
+.usd-docs h5, .usd-docs h6 { font-size: 1rem; }
+.usd-docs code { font-size: .85em; }
+
+/* file library */
+.usd-thumb { height: 120px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+  background: var(--bs-tertiary-bg); border-bottom: 1px solid var(--bs-border-color); border-radius: var(--bs-card-inner-border-radius, .375rem) var(--bs-card-inner-border-radius, .375rem) 0 0; }
+.usd-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.usd-mini-thumb, .usd-pick-thumb { display: inline-flex; align-items: center; justify-content: center; overflow: hidden; flex: none;
+  background: var(--bs-tertiary-bg); border: 1px solid var(--bs-border-color); border-radius: .25rem; }
+.usd-mini-thumb { width: 32px; height: 32px; }
+.usd-pick-thumb { width: 64px; height: 64px; }
+.usd-mini-thumb img, .usd-pick-thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.usd-ext { font-size: .65rem; font-weight: 700; color: var(--bs-secondary-color); letter-spacing: .03em; }
+.usd-thumb .usd-ext { font-size: 1rem; }
+.usd-field-thumb:empty { display: none; }
+.usd-field-thumb { display: inline-flex; align-items: center; padding: 0 .25rem; border: var(--bs-border-width) solid var(--bs-border-color); border-left: 0; background: var(--bs-body-bg); }
+.usd-field-thumb .usd-mini-thumb { width: 26px; height: 26px; border: 0; }
+.usd-file-pop { position: absolute; z-index: 1060; width: 380px; max-width: 92vw; }
+.usd-file-grid { display: flex; flex-wrap: wrap; gap: 4px; max-height: 260px; overflow-y: auto; }
+.usd-file-pick { display: flex; flex-direction: column; align-items: center; width: 82px; padding: 3px; }
+.usd-file-pick:hover { background: var(--bs-secondary-bg); }
+.usd-pick-key { font-family: var(--bs-font-monospace); font-size: .7rem; max-width: 76px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.usd-attach-row code { flex: none; }
+.usd-attach-image { max-width: 320px; max-height: 240px; border-radius: 4px; }
+.usd-footer-icon { width: 20px; height: 20px; border-radius: 50%; margin-right: .35rem; vertical-align: middle; }
